@@ -12,7 +12,7 @@ First Class Honours Computer Science Graduate | Full-Stack Developer | JavaScrip
 
 ## 🚀 Projects
 
-- 🏥 Emergency Response App (Flutter) - 99% grade
+- 🏥 Emergency Response App (Flutter)
 - 🔗 Blockchain DApp (React, Solidity)
 - 📡 Task Management API (Node.js, MongoDB)
 - 🤖 Machine Learning System (Python, TensorFlow)
